@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Before" android:textColor="@color/text_secondary" />
+    <ImageView android:id="@+id/beforeImage" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginTop="6dp" android:background="@drawable/bg_image_placeholder" android:scaleType="centerCrop" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="After" android:textColor="@color/text_secondary" />
+    <ImageView android:id="@+id/afterImage" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginTop="6dp" android:background="@drawable/bg_image_placeholder" android:scaleType="centerCrop" />
+    <TextView android:id="@+id/descriptionText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/text_primary" android:textStyle="bold" />
+</LinearLayout>

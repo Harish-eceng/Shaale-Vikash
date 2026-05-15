@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:orientation="vertical"
+    android:padding="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/backButton" android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/bg_chip" android:contentDescription="Back" android:src="@drawable/ic_home" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:text="Settings" android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall" android:textColor="@color/text_primary" android:textStyle="bold" />
+    </LinearLayout>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/darkModeSwitch" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Dark mode" />
+    <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/notificationSwitch" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Notifications" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/aboutButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="About app" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/privacyButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Privacy policy" />
+</LinearLayout>
